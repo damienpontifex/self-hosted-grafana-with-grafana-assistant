@@ -1,6 +1,6 @@
 services:
   lgtm:
-    image: grafana/otel-lgtm:0.41.2
+    image: grafana/otel-lgtm:0.42.0
     ports:
       - 3000:3000 # Grafana UI User: admin, password: admin
     environment:
